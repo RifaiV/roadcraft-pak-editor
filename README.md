@@ -20,7 +20,7 @@ All-in-one desktop modding suite for **RoadCraft** (Windows / PyQt6). Browse, pr
 
 ## Download (Windows)
 
-Download the latest standalone `RoadCraft PakEditor.exe` from the [Releases](https://github.com/RifaiV/roadcraft-pak-editor/releases) page — no Python installation required.
+Download the latest standalone `RoadCraft PakEditor.exe` from the [Latest Release](https://github.com/RifaiV/roadcraft-pak-editor/releases/latest) page — no Python installation required.
 
 On first launch, point the editor to your RoadCraft `root` folder (the folder containing `paks/client/`). Settings, backups, and downloaded audio decoders are stored in `%APPDATA%\RoadCraftPakEditor`.
 
