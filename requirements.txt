@@ -1,0 +1,6 @@
+PyQt6>=6.5
+Pillow>=10.0
+texture2ddecoder>=0.1.0
+numpy>=1.24
+ispc-texcomp>=1.0.0
+svg.path>=6.0

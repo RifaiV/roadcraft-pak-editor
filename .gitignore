@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Local settings (contain your game folder path) and PAK backups
+viewer_settings.json
+pak_backups/
+*.bak
+*.tmp
+
+# Third-party binaries: vgmstream is downloaded and checksum-verified on first use
+tools/*.exe
+tools/*.dll
+tools/*-COPYING.txt
+tools/installtmp/
+tools/7ztemp/
+
+# Font files extracted for local testing; not used by the app and not redistributable
+fonts/
