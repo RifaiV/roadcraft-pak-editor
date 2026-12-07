@@ -6,6 +6,18 @@ All-in-one desktop modding suite for **RoadCraft** (Windows / PyQt6). Browse, pr
 
 ---
 
+## Screenshots
+
+| Paint & Livery Studio | Images & Textures |
+|---|---|
+| ![Paint Studio](screenshot/PaintStudio.png) | ![Images](screenshot/Images.png) |
+
+| PAK Files | Audio Studio |
+|---|---|
+| ![PAK Files](screenshot/PakFiles.png) | ![Audio Studio](screenshot/AudioStudio.png) |
+
+---
+
 ## Download (Windows)
 
 Download the latest standalone `RoadCraft PakEditor.exe` from the [Releases](https://github.com/RifaiV/roadcraft-pak-editor/releases) page — no Python installation required.
